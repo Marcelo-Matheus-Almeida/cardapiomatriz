@@ -1,6 +1,6 @@
 {
-  "weekLabel": "Semana de 16/11",
-  "validUntil": "2026-11-20T23:59:00-03:00",
+  "weekLabel": "Semana de 23/11",
+  "validUntil": "2026-11-27T23:59:00-03:00",
   "days": [
     {
       "key": "seg",
@@ -13,8 +13,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Fricassê de Frango",
-            "Iscas de Carne c/ Pimentões Grelhados"
+            "Strogonoff de Frango",
+            "Iscas de Carne Grelhada na Chapa"
           ]
         },
         {
@@ -22,7 +22,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Berinjela Refogada",
+            "Legumes Refogado",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -32,9 +32,8 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Almeirão",
-            "Cenoura Ralada",
-            "Tomate"
+            "Alface Crespa",
+            "Tomate com Pepino"
           ]
         },
         {
@@ -54,8 +53,8 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Cocada Cremosa",
-            "Melão"
+            "Mousse de Morango",
+            "Maçã"
           ]
         }
       ]
@@ -71,8 +70,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Bife Grelhado",
-            "Calabresa Acebolada"
+            "Cupim Assado",
+            "Iscas de Frango Grelhado com Cebola e Salsa"
           ]
         },
         {
@@ -80,7 +79,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Batata Smile",
+            "Arroz de Forno com Presunto e Queijo",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -90,9 +89,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Radicchio c/ Acelga",
-            "Tabule",
-            "Feijão Branco"
+            "Alface Roxa com Alface Crespa",
+            "Cenoura Cozida",
+            "Ervilha com Palmito"
           ]
         },
         {
@@ -112,7 +111,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Mousse de Maracujá"
+            "Pêssego em Calda"
           ]
         }
       ]
@@ -128,8 +127,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Copa Lombo Assada",
-            "Frango Xadrez"
+            "Bisteca Grelhada",
+            "Omelete de Alho Poró"
           ]
         },
         {
@@ -137,7 +136,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Purê de Mandioquinha",
+            "Macarrão ao Sugo",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -147,9 +146,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Alface Crespa",
-            "Batata c/ Ovos",
-            "Lentilha c/ Tomate"
+            "Couve",
+            "Tomate",
+            "Beterraba Ralada"
           ]
         },
         {
@@ -169,7 +168,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Gelatina de Limão"
+            "Gelado de Abacaxi"
           ]
         }
       ]
@@ -185,8 +184,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Coxinha da Asa Assada",
-            "Carne Moída Refogada c/ Legumes"
+            "Filé de Sobrecoxa Assada",
+            "Picadinho de Carne com Cenoura"
           ]
         },
         {
@@ -194,7 +193,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Capeletti ao Sugo",
+            "Virado de Abobrinha",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -204,9 +203,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Escarola c/ Tomate Cereja",
+            "Escarola com Tomate Cereja",
             "Brócolis",
-            "Abobrinha c/ Cebola Roxa"
+            "Berinjela"
           ]
         },
         {
@@ -234,7 +233,7 @@
     {
       "key": "sex",
       "name": "Sexta",
-      "emoji": "✊🏾",
+      "emoji": "🍲",
       "number": 5,
       "sections": [
         {
@@ -242,7 +241,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Feriado"
+            "Tilápia no Fubá",
+            "Bife Grelhado"
           ]
         },
         {
@@ -250,7 +250,9 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Feriado"
+            "Mandioca Frita",
+            "Arroz Branco / Integral",
+            "Feijão Carioca"
           ]
         },
         {
@@ -258,7 +260,8 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Feriado"
+            "Agrião com Tomate Seco",
+            "Abóbora Brasileira"
           ]
         },
         {
@@ -266,7 +269,11 @@
           "title": "Sucos",
           "emoji": "🧃",
           "items": [
-            "Feriado"
+            "Limão",
+            "Maçã",
+            "Laranja",
+            "Guaraná",
+            "Goiaba"
           ]
         },
         {
@@ -274,11 +281,11 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Feriado"
+            "Salada de Frutas"
           ]
         }
       ]
     }
   ],
-  "appVersion": "11.7"
+  "appVersion": "11.8"
 }
