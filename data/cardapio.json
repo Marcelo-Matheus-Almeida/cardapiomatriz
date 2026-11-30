@@ -1,6 +1,6 @@
 {
-  "weekLabel": "Semana de 23/11",
-  "validUntil": "2026-11-27T23:59:00-03:00",
+  "weekLabel": "Semana de 30/11",
+  "validUntil": "2026-12-04T23:59:00-03:00",
   "days": [
     {
       "key": "seg",
@@ -13,8 +13,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Strogonoff de Frango",
-            "Iscas de Carne Grelhada na Chapa"
+            "Filé de Frango Grelhado",
+            "Calabresa à Portuguesa"
           ]
         },
         {
@@ -22,7 +22,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Legumes Refogado",
+            "Arroz Biro-Biro",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -32,8 +32,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Alface Crespa",
-            "Tomate com Pepino"
+            "Acelga",
+            "Cenoura Ralada",
+            "Lentilha"
           ]
         },
         {
@@ -53,7 +54,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Mousse de Morango",
+            "Arroz Doce",
             "Maçã"
           ]
         }
@@ -70,8 +71,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Cupim Assado",
-            "Iscas de Frango Grelhado com Cebola e Salsa"
+            "Lagarto Assado ao Molho Champignon",
+            "Cubos de Frango com Batatas"
           ]
         },
         {
@@ -79,7 +80,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Arroz de Forno com Presunto e Queijo",
+            "Nhoque ao Sugo",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -89,9 +90,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Alface Roxa com Alface Crespa",
-            "Cenoura Cozida",
-            "Ervilha com Palmito"
+            "Chicória",
+            "Beterraba Cozida",
+            "Grão de Bico"
           ]
         },
         {
@@ -111,7 +112,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Pêssego em Calda"
+            "Mousse de Chocolate"
           ]
         }
       ]
@@ -127,8 +128,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Bisteca Grelhada",
-            "Omelete de Alho Poró"
+            "Filé de Sassami Empanado ao Molho Rose",
+            "Bife de Panela"
           ]
         },
         {
@@ -136,7 +137,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Macarrão ao Sugo",
+            "Creme de Milho",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -146,9 +147,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Couve",
-            "Tomate",
-            "Beterraba Ralada"
+            "Escarola",
+            "Abóbora Brasileira",
+            "Berinjela"
           ]
         },
         {
@@ -184,8 +185,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Filé de Sobrecoxa Assada",
-            "Picadinho de Carne com Cenoura"
+            "Feijoada",
+            "Omelete de Legumes"
           ]
         },
         {
@@ -193,7 +194,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Virado de Abobrinha",
+            "Farofa de Couve",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -203,9 +204,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Escarola com Tomate Cereja",
-            "Brócolis",
-            "Berinjela"
+            "Alface Crespa",
+            "Tomate",
+            "Pepino Japonês"
           ]
         },
         {
@@ -225,7 +226,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Gelado de Morango"
+            "Doce de Leite com Ameixa"
           ]
         }
       ]
@@ -241,8 +242,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Tilápia no Fubá",
-            "Bife Grelhado"
+            "Sobrecoxa Assada",
+            "Yakissoba de Carne com Legumes"
           ]
         },
         {
@@ -250,7 +251,6 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Mandioca Frita",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -260,8 +260,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Agrião com Tomate Seco",
-            "Abóbora Brasileira"
+            "Alface Roxo",
+            "Tomate",
+            "Salpicão de Salsicha"
           ]
         },
         {
@@ -281,11 +282,11 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Salada de Frutas"
+            "Pavê de Pêssego"
           ]
         }
       ]
     }
   ],
-  "appVersion": "11.8"
+  "appVersion": "11.9"
 }
