@@ -1,6 +1,6 @@
 {
-  "weekLabel": "Semana de 14/12",
-  "validUntil": "2026-12-18T23:59:00-03:00",
+  "weekLabel": "Semana de 21/12",
+  "validUntil": "2026-12-25T23:59:00-03:00",
   "days": [
     {
       "key": "seg",
@@ -13,8 +13,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Filé de Frango Grelhado",
-            "Carne Moída com Batata e Cenoura"
+            "Bife Grelhado",
+            "Frango em Cubos com Pimentões"
           ]
         },
         {
@@ -22,7 +22,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Espaguete ao Sugo",
+            "Purê de Batata",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -32,9 +32,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Repolho Verde",
-            "Tomate",
-            "Lentilha"
+            "Acelga",
+            "Cenoura Ralada",
+            "Ervilha"
           ]
         },
         {
@@ -54,7 +54,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Gelado de Coco",
+            "Mousse de Morango",
             "Maçã"
           ]
         }
@@ -71,8 +71,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Strogonoff de Carne",
-            "Cubos de Frango Empanado"
+            "Ave Assada (Blesser AURORA)",
+            "Pernil Assado ao Molho de Mostarda"
           ]
         },
         {
@@ -80,7 +80,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Chuchu Refogado",
+            "Farofa de Castanha do Caju",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -90,9 +90,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Escarola",
-            "Batata Bolinha ao Alecrim",
-            "Pepino com Rabanete"
+            "Folhas Mistas",
+            "Salpicão de Frango",
+            "Tomate"
           ]
         },
         {
@@ -112,7 +112,8 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Mousse de Leite em Pó"
+            "Panna Cotta com Calda de Morango",
+            "Pêssego, Ameixa e Uvas"
           ]
         }
       ]
@@ -128,8 +129,8 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Copa Lombo Suíno Assado",
-            "Omelete de Brócolis"
+            "Cupim Assado ao Molho de Champignon",
+            "Iscas de Frango Acebolado"
           ]
         },
         {
@@ -137,7 +138,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Baião de Dois",
+            "Brócolis Gratinado",
             "Arroz Branco / Integral",
             "Feijão Carioca"
           ]
@@ -147,9 +148,9 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Alface Crespa",
-            "Cenoura Cozida",
-            "Beterraba Ralada"
+            "Chicória",
+            "Vinagrete",
+            "Beterraba Cozida"
           ]
         },
         {
@@ -169,7 +170,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Gelatina de Uva"
+            "Mosaico de Gelatina"
           ]
         }
       ]
@@ -177,7 +178,7 @@
     {
       "key": "qui",
       "name": "Quinta",
-      "emoji": "🥩",
+      "emoji": "🎄",
       "number": 4,
       "sections": [
         {
@@ -185,8 +186,7 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Sobrecoxa Assada",
-            "Costela Bovina com Batata"
+            "Feriado"
           ]
         },
         {
@@ -194,9 +194,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Purê de Abóbora",
-            "Arroz Branco / Integral",
-            "Feijão Carioca"
+            "Feriado"
           ]
         },
         {
@@ -204,9 +202,7 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Alface Lisa",
-            "Brócolis",
-            "Feijão Fradinho à Vinagrete"
+            "Feriado"
           ]
         },
         {
@@ -214,11 +210,7 @@
           "title": "Sucos",
           "emoji": "🧃",
           "items": [
-            "Limão",
-            "Maçã",
-            "Laranja",
-            "Guaraná",
-            "Goiaba"
+            "Feriado"
           ]
         },
         {
@@ -226,7 +218,7 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Brigadeiro"
+            "Feriado"
           ]
         }
       ]
@@ -234,7 +226,7 @@
     {
       "key": "sex",
       "name": "Sexta",
-      "emoji": "🍲",
+      "emoji": "🎄",
       "number": 5,
       "sections": [
         {
@@ -242,8 +234,7 @@
           "title": "Prato Principal",
           "emoji": "🍛",
           "items": [
-            "Maminha Assada",
-            "Iscas de Frango com Legumes"
+            "Feriado"
           ]
         },
         {
@@ -251,9 +242,7 @@
           "title": "Acompanhamentos",
           "emoji": "🍚",
           "items": [
-            "Canelone de Frios ao Sugo",
-            "Arroz Branco / Integral",
-            "Feijão Carioca"
+            "Feriado"
           ]
         },
         {
@@ -261,8 +250,7 @@
           "title": "Saladas",
           "emoji": "🥗",
           "items": [
-            "Alface Crespa",
-            "Tomate"
+            "Feriado"
           ]
         },
         {
@@ -270,11 +258,7 @@
           "title": "Sucos",
           "emoji": "🧃",
           "items": [
-            "Limão",
-            "Maçã",
-            "Laranja",
-            "Guaraná",
-            "Goiaba"
+            "Feriado"
           ]
         },
         {
@@ -282,11 +266,11 @@
           "title": "Sobremesa",
           "emoji": "🍮",
           "items": [
-            "Doce de Leite com Ameixa"
+            "Feriado"
           ]
         }
       ]
     }
   ],
-  "appVersion": "11.11"
+  "appVersion": "11.12"
 }
